@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sahle</title>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <style>
+    body {
+      background-color: black;
+      color: white;
+      font-family: Arial, sans-serif;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+      line-height: 1.6;
+    }
+    a { color: #4da6ff; }   /* links appear blue */
+    pre, code {
+      background: #222;
+      color: #0f0;
+      padding: 5px 8px;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <div id="content"></div>
+
+  <script>
+    const markdown = `
+<!-- Right-aligned horizontal navbar --> 
+<nav style="
+    position: fixed;
+    top: 0px;
+    right: 0;
+    background: #100f0fff;
+    padding: 20px;
+    border-left: 1px solid #b48b8bff;
+    white-space: nowrap;
+">
+  <img src="assets/Logo.png" alt="Logo" style="height: 35px;">
+  <a href="#Home" style="margin-right: 30px;">Home</a>
+  <a href="#About" style="margin-right: 30px;">About</a>
+  <a href="#Resume" style="margin-right: 30px;">Resume</a>
+  <a href="#S" style="margin-right: 30px;">Skills</a>
+  <a href="#W" style="margin-right: 30px;">Recent Works</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<!-- Page sections with full viewport height -->
+<section id="Home" style="height:100vh; padding: 50px 20px;">
+  <h2>Welcome to my personal webpage</h2>          
+  <div style="display: flex;">
+  <div style="flex: 1; padding: 1px;">
+    <h2>I am Sahle</h2>
+    <h2>
+  I am <span style="color: red; font-size: 30px; font-weight: bold;">an Industrial Design Engineer and a Chemical Engineer</span>.
+</h2>
+    <img src="assets/address icon.png" alt="Logo" style="height: 25px;"> Yinzhou district, Ningbo, Zhejiang province, China<p>
+    <img src="assets/zipcode  Icon.png" alt="Logo" style="height: 25px;"> 315100<p>
+    <img src="assets/Email Icon.png" alt="Logo" style="height: 25px;"> sahlehk24@gmail.com <p>
+    <a href="#W" style="display:inline-block; background-color:#1e90ff; color:white; padding:10px 20px; border-radius:5px; text-decoration:none; font-weight:bold;">
+  Watch My Works
+</a>
+
+   
+  </div>
+  <div style="flex: 1; padding: 1px;">
+    <img src="assets/photo.png" alt="Logo"style="height: 450px;"/>  
+
+
+  > *If you can dream it, you can do it. Your limits are all within yourself.*  
+**Brian Tracy** 
+  </div>
+
+</div>
+</div>
+</section>
+
+<section id="About" style="height:100vh; padding: 50px 20px;">
+  <h1>About Me</h1>
+  <p style="text-align: justify; max-width: 800px;line-height: 2.2; font-size: 18px; text-indent: 40px;"> I am a motivated and forward-thinking individual with a strong foundation in design thinking, problem-solving, and creative innovation. Throughout my academic and professional journey, I have developed key soft skills such as adaptability, teamwork, leadership, and effective communication, which allow me to thrive in dynamic environments. I am eager to gain practical experience, collaborate with diverse teams, and continuously grow through new challenges and opportunities. With a long-term vision of establishing my own manufacturing company, I am committed to building the knowledge, skills, and network required to contribute meaningfully to organizations while preparing for future entrepreneurial endeavors</p>
+</section>
+
+<section id="Resume" style="height:100vh; padding: 50px 20px;">
+  <h1>Resume</h1>
+  <h3>Educational Background <img src="assets/Zhejiang_University_Logo.svg.png" alt="Logo" style="height: 65px;"><img src="assets/AASTU logo.png" alt="Logo" style="height: 65px;"></h3>
+  <div style="display: flex; justify-content: space-between;">
+  <div style="width: 25%;">
+    [September 2023-]  
+    <br/>
+    <br/>  
+  </div>
+  <div style="width: 73%;">  
+
+**Master’s in Industrial Design Engineering**   
+[Ningbo Innovation Center, Zhejiang University](https://www.zju.edu.cn/english/),China <br/>  
+
+  </div>
+</div>
+<div style="display: flex; justify-content: space-between;">
+  <div style="width: 25%;">
+    [October 2013 – June 2018]  
+    <br/>
+    <br/>   
+  </div>
+  <div style="width: 73%;">  
+
+**Bachelor of Science in Chemical Engineering**  
+[Addis Ababa Science and Technology University](https://www.aastu.edu.et/),Ethiopia  
+
+  </div>
+</div>
+<h3>Work Experience <img src="assets/Mint logo.png" alt="Logo" style="height: 75px;"></h3>
+  <div style="display: flex; justify-content: space-between;">
+  <div style="width: 25%;">
+    [July 2019- August 2023]  
+    <br/>
+    <br/>   
+  </div>
+  <div style="width: 73%;">  
+
+**Chemical and Related Industry Support Specialist**  
+[Ministry of Innovation and Technology](http://www.mint.gov.et/), Ethiopia<br/>
+</div>
+</div>
+<div style="display: flex; justify-content: space-between;">
+  <div style="width: 25%;">
+    My Responsibilities were: 
+    <br/>
+    <br/>   
+  </div>
+  <div style="width: 73%;">  
+
+* To assess the national technological capability and productivity of chemical  
+industries  
+* To support the small and medium-scale chemical industries in a way that can  
+improve their overall productivity by providing training and cutting-edge  
+technologies. 
+
+  </div>
+</div>
+</section>
+
+<section id="S" style="height:100vh; padding: 50px 20px;">
+  <h1>Skills</h1>  
+
+* **Fusion 360:** 3D CAD modeling, generative design, CAM, simulation  
+<br/>
+
+* **SolidWorks:** Mechanical design, assembly modeling, FEA simulation, engineering drawings 
+<br/>  
+
+* **Aspen Plus:** Process simulation, thermodynamic analysis, chemical process optimization
+<br/>  
+
+* **Arduino IDE:** Microcontroller programming and prototyping  
+<br/>  
+
+* **Figma:**  UI/UX design and interactive prototyping 
+<br/>  
+
+* **3D Printing:** Fused Deposition modelling  
+<br/>  
+
+* **Laser Cutting:** Cutting and Engraving
+</section>
+
+<section id="W" style="height:100vh; padding: 50px 20px;">
+  <h1>My Recent Works</h1> 
+
+***AllFit Chair***   
+  
+<img src="assets/my design.png" alt="Logo" style="height: 450px;"> 
+</a>
+
+<details>  
+
+*<summary>Read more about the product</summary>*
+
+My innovative Design, the AllFit Chair enables simultaneous adjustment of seat height, backrest, and armrest through a single-lever mechanism, ensuring instant ergonomic alignment for any user. Its unique significance lies in enhancing comfort, reducing strain, and promoting health while saving adjustment time. The chair is especially suited for shared environments—offices, schools, libraries, healthcare, and laboratories—where users of varying heights depend on the same chair.
+
+</details> 
+
+</section>
+
+<section id="contact" style="height:100vh; padding: 50px 20px;">
+  <h1>Contact</h1>
+  <p style="text-align: justify; max-width: 800px;line-height: 1.6; text-indent: 30px;">Feel free to reach out—whether to share ideas, collaborate, or just say hello. I’m open to opportunities, ready to work, and eager to connect.</p>
+  <div style="display: flex;">
+
+  <div style="flex: 1; padding: 0px;">
+    <img src="assets/address icon.png" alt="Logo" style="height: 25px;"> Yinzhou district, Ningbo, Zhejiang province, China<p>
+    <img src="assets/zipcode  Icon.png" alt="Logo" style="height: 25px;"> 315100<p>
+    <img src="assets/Email Icon.png" alt="Logo" style="height: 25px;"> sahlehk24@gmail.com <p>  
+Let's get social: 
+<a href="https://www.facebook.com/profile.php?id=100009273511210">
+  <img src="assets/Facebook%20Icon.png" alt="Facebook" width="35" height="35"> <a href="https://www.linkedin.com/in/sahle-hagos-kidanu-556b7016a/">
+  <img src="assets/Linked Icon.png" alt="Linkedin" width="35" height="35">
+</a>
+</a>
+ <br><br> 
+   
+  <iframe
+  src="https://www.google.com/maps?q=29.809139,121.575639&z=17&output=embed"
+  width="400"
+  height="300"
+  style="border:0;"
+  allowfullscreen
+  loading="lazy"
+  referrerpolicy="no-referrer-when-downgrade">
+</iframe> 
+  </div>
+
+  <div style="flex: 1; padding: 0px;">
+  <form action="https://formsubmit.co/sahlehk24@gmail.com" method="POST">
+  <!-- To prevent spam -->
+  <input type="hidden" name="_captcha" value="false">
+  
+  <!-- Redirect after successful submission (optional) -->
+  <input type="hidden" name="_next" value="https://sahle24.github.io/thank-you">
+
+  <label for="name">Name:</label>
+  <input type="text" id="name" name="name" required><br><br>
+
+  <label for="email">Email:</label>
+  <input type="email" id="email" name="email" required><br><br>
+
+  <label for="subject">Subject:</label>
+  <input type="text" id="subject" name="subject"><br><br>
+
+  <label for="message">Message:</label>
+  <textarea id="message" name="message" rows="5" required></textarea><br><br>
+
+  <button type="submit">Send</button>
+</form>
+
+  </div>
+
+</div>
+</section>
+<p style="background-color:black; color:white; text-align:center; padding:10px; border-radius:5px;">
+  © 2024 Personal Website. All rights reserved.
+</p>
+
+
+    `;
+
+    document.getElementById('content').innerHTML = marked.parse(markdown);
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
